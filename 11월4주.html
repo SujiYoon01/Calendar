@@ -572,7 +572,7 @@
 
 
   var TODAY = new Date();
-  var CUR_M = TODAY.getMonth() + 1; // real device month — used only for "이번 달" emphasis, not shown as a date label
+  var CUR_M = 11; // real device month — used only for "이번 달" emphasis, not shown as a date label
   if (CUR_M < 2 || CUR_M > 12) CUR_M = 0; // outside the Feb–Dec range covered by this sheet
 
   var collapsedGroups = new Set();
@@ -630,7 +630,7 @@
 
   // Real <td> per month (merged via colspan for multi-month chips) — this
   // 이번 달을 5주로 나눠서 CUR_WEEK 주차만 칠함 (1~5)
-  var CUR_WEEK = 4;
+  var CUR_WEEK = 5;
   function weekBand(s, span){
     var w = 1 / span, off = (CUR_M - s) / span;
     var a = (off + (CUR_WEEK - 1) / 5 * w) * 100, b = (off + CUR_WEEK / 5 * w) * 100;
